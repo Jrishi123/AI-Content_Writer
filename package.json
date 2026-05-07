@@ -1,0 +1,24 @@
+{
+  "name": "ai-content-studio",
+  "version": "1.0.0",
+  "description": "A portfolio-ready AI content writing assistant with strategy, generation, and editing workflows.",
+  "type": "module",
+  "scripts": {
+    "dev": "npx netlify dev",
+    "build": "echo \"Static site ready\"",
+    "start": "npx netlify dev"
+  },
+  "keywords": [
+    "ai",
+    "content-writing",
+    "portfolio",
+    "netlify",
+    "openai"
+  ],
+  "author": "Rishi",
+  "license": "MIT",
+  "dependencies": {
+    "@netlify/functions": "^2.8.1",
+    "openai": "^4.104.0"
+  }
+}

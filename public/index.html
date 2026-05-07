@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Content Studio</title>
+    <meta
+      name="description"
+      content="AI Content Studio helps marketers and founders turn campaign ideas into structured, editable content drafts."
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="workspace" aria-label="AI content writing workspace">
+        <div class="intro">
+          <p class="eyebrow">Portfolio Project</p>
+          <h1>AI Content Studio</h1>
+          <p>
+            Turn a rough campaign idea into blog outlines, social posts, emails,
+            and polished copy with brand voice controls.
+          </p>
+        </div>
+
+        <form id="contentForm" class="panel input-panel">
+          <div class="field">
+            <label for="goal">Content goal</label>
+            <textarea
+              id="goal"
+              name="goal"
+              rows="5"
+              placeholder="Example: Launch a productivity app for students who struggle with planning weekly study goals."
+              required
+            ></textarea>
+          </div>
+
+          <div class="grid">
+            <div class="field">
+              <label for="format">Format</label>
+              <select id="format" name="format">
+                <option>Blog outline</option>
+                <option>LinkedIn post</option>
+                <option>Email campaign</option>
+                <option>Landing page copy</option>
+                <option>Instagram caption</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="tone">Tone</label>
+              <select id="tone" name="tone">
+                <option>Clear and helpful</option>
+                <option>Bold and persuasive</option>
+                <option>Warm and conversational</option>
+                <option>Premium and concise</option>
+                <option>Playful and punchy</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid">
+            <div class="field">
+              <label for="audience">Audience</label>
+              <input
+                id="audience"
+                name="audience"
+                placeholder="Startup founders, students, creators..."
+                value="early-stage startup founders"
+              />
+            </div>
+
+            <div class="field">
+              <label for="keywords">Keywords</label>
+              <input
+                id="keywords"
+                name="keywords"
+                placeholder="AI writing, content workflow, brand voice"
+              />
+            </div>
+          </div>
+
+          <button class="primary-action" type="submit">
+            Generate content
+          </button>
+        </form>
+
+        <section class="panel output-panel" aria-live="polite">
+          <div class="toolbar">
+            <div>
+              <p class="eyebrow">Generated Draft</p>
+              <h2 id="outputTitle">Ready when you are</h2>
+            </div>
+            <button id="copyButton" class="secondary-action" type="button">
+              Copy
+            </button>
+          </div>
+
+          <div id="status" class="status">
+            Add your campaign details and generate a content draft.
+          </div>
+
+          <article id="output" class="output">
+            <h3>What this project demonstrates</h3>
+            <ul>
+              <li>Prompt design for useful marketing outputs.</li>
+              <li>Secure API usage through a serverless backend.</li>
+              <li>Clean content workflow UI for a real portfolio case study.</li>
+            </ul>
+          </article>
+        </section>
+      </section>
+    </main>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>
